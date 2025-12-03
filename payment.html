@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Cafe - Payment</title>
+  <link rel="stylesheet" href="paystyle.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Cozy Cafe</h1>
+    </div>
+  </header>
+
+  <section class="payment-section">
+    <div class="container">
+      <h2>Checkout Payment</h2>
+      <div class="payment-form">
+        <form id="paymentForm">
+          <h3>Billing Information</h3>
+          <input type="text" id="name" placeholder="Full Name" required>
+          <input type="email" id="email" placeholder="Email Address" required>
+          <input type="text" id="address" placeholder="Billing Address" required>
+
+          <h3>Card Details</h3>
+          <input type="text" id="card-number" placeholder="Card Number" maxlength="16" required>
+          <div class="card-info">
+            <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" required>
+            <input type="text" id="cvv" placeholder="CVV" maxlength="3" required>
+          </div>
+
+          <h3>Order Summary</h3>
+          <div id="order-summary"></div>
+          <p id="order-total"></p>
+
+          <button type="submit">Pay Now</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cozy Cafe. All rights reserved.</p>
+  </footer>
+
+  <script src="payment.js"></script>
+</body>
+</html>
